@@ -4,13 +4,26 @@
         "title": "カープ床田寛樹、残留報告で仕掛けた「どっきり」 新井貴浩監督「しばいたろかと」",
         "rawTitle": "カープ床田寛樹、残留報告で仕掛けた「どっきり」 新井貴浩監督「しばいたろかと」 - 中国新聞デジタル",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53UHFvVWdSODV5c0dIVFktdWUyUDhnWFppQi1TcEpNaGZMUGJRLWY0MFdhN0o2TjI0QzJuT0FteFhST3EzbFdTd3FmZ1V3U2pTR1RqOTNzMHZrZw?oc=5",
-        "pubDate": "2026-12-05T11:49:57+00:00",
+        "pubDate": "2026-12-05T10:44:00+00:00",
         "source": "中国新聞デジタル",
         "teamLevel": "球団全般",
         "players": [
             "新井貴浩",
             "床田寛樹"
         ],
+        "categories": [
+            "球団・選手話題"
+        ]
+    },
+    {
+        "id": "9b3af5b35f78a70f",
+        "title": "子どもの健やかな育成を目指しカープ選手が野球教室 三次市(広島テレビ ニュース)",
+        "rawTitle": "子どもの健やかな育成を目指しカープ選手が野球教室 三次市(広島テレビ ニュース) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83dEdBcjBuMzBxZmduZGZKM3hKZGFSMXQzZDJVTUx4SnlFdXVvanE2c2NSVHplRER0NmQ4cjV0d1hpbG5yRWk1cHladkNBc1BPQnFiWnpCQ3JuY2JtSGRHd2VtcGV3SzVkLXNFemI3eUZDcnAzQkpfOGo0OTVoNHM?oc=5",
+        "pubDate": "2026-12-05T09:57:00+00:00",
+        "source": "Yahoo!ニュース",
+        "teamLevel": "二軍・ファーム",
+        "players": [],
         "categories": [
             "球団・選手話題"
         ]
@@ -46,22 +59,6 @@
         ]
     },
     {
-        "id": "cef14f22c81daa44",
-        "title": "【広島】新井監督 球団初のFA獲得となった楽天太田光の加入を歓迎「扇の要なので大きい」",
-        "rawTitle": "【広島】新井監督 球団初のFA獲得となった楽天太田光の加入を歓迎「扇の要なので大きい」 - 日刊スポーツ",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTQzWUJ6ZnpWZldJMU9UZmNBazY4cWZyUnJJV1lnUW1YSklUNVB3dE9pX0RsbFE4YTlXcjdwYU40azg1Ums0eDM5LUVTc21oYUpObktQdkc5UzFad1lwTDdsdzZWYXVYQTg2RWd4dXR6eWpra0NwTXJIWlN4TXpRbEZURkY0SFg5dTZ5b0pBcw?oc=5",
-        "pubDate": "2026-12-05T08:37:53+00:00",
-        "source": "日刊スポーツ",
-        "teamLevel": "球団全般",
-        "players": [
-            "新井貴浩"
-        ],
-        "categories": [
-            "ドラフト・新戦力",
-            "契約・編成"
-        ]
-    },
-    {
         "id": "4de5f687345c83a3",
         "title": "【広島】新井監督 床田寛樹の“フェイント残留報告”に来春キャンプで「地獄の走り込み」厳命?",
         "rawTitle": "【広島】新井監督 床田寛樹の“フェイント残留報告”に来春キャンプで「地獄の走り込み」厳命? - 日刊スポーツ",
@@ -91,6 +88,22 @@
         ],
         "categories": [
             "キャンプ・練習"
+        ]
+    },
+    {
+        "id": "cef14f22c81daa44",
+        "title": "【広島】新井監督 球団初のFA獲得となった楽天太田光の加入を歓迎「扇の要なので大きい」",
+        "rawTitle": "【広島】新井監督 球団初のFA獲得となった楽天太田光の加入を歓迎「扇の要なので大きい」 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTQzWUJ6ZnpWZldJMU9UZmNBazY4cWZyUnJJV1lnUW1YSklUNVB3dE9pX0RsbFE4YTlXcjdwYU40azg1Ums0eDM5LUVTc21oYUpObktQdkc5UzFad1lwTDdsdzZWYXVYQTg2RWd4dXR6eWpra0NwTXJIWlN4TXpRbEZURkY0SFg5dTZ5b0pBcw?oc=5",
+        "pubDate": "2026-12-05T06:50:36+00:00",
+        "source": "日刊スポーツ",
+        "teamLevel": "球団全般",
+        "players": [
+            "新井貴浩"
+        ],
+        "categories": [
+            "ドラフト・新戦力",
+            "契約・編成"
         ]
     },
     {
@@ -278,6 +291,21 @@
         ]
     },
     {
+        "id": "3588587ddf74d78f",
+        "title": "ロッテが小園海斗を獲得発表 最初に謝罪「真摯に野球と向き合い絶対に結果出したい」サブロー監督「責任持って指導します」",
+        "rawTitle": "ロッテが小園海斗を獲得発表 最初に謝罪「真摯に野球と向き合い絶対に結果出したい」サブロー監督「責任持って指導します」 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY3liend1WUx2eDN1NmQ0TFB6WkJkSzBfdHpZWUtJLXl4azNodmhZdWFBZWI5Sy01eXpYc0c4MFl0ZEVld3p0anM3YVFvZ3ZLRlpUQXF3TTFzb08wenZuYUo5MHdDR2hOdDRHbFpfRDVScG5GQzJqTFZ0QnFQQnM?oc=5",
+        "pubDate": "2026-12-04T20:01:19+00:00",
+        "source": "Yahoo!ニュース",
+        "teamLevel": "球団全般",
+        "players": [
+            "小園海斗"
+        ],
+        "categories": [
+            "ドラフト・新戦力"
+        ]
+    },
+    {
         "id": "1a9f382d86a8fcad",
         "title": "【ノーカット】大幅アップ カープ遠藤 契約更改会見(2026年12月4日掲載)",
         "rawTitle": "【ノーカット】大幅アップ カープ遠藤 契約更改会見(2026年12月4日掲載) - 日テレNEWS NNN",
@@ -349,10 +377,10 @@
         ]
     },
     {
-        "id": "acfe921117a3c2a7",
+        "id": "cf9b2db40655330b",
         "title": "カープ床田寛樹投手 4年12億円の大型契約 FA宣言残留した思い(広島テレビ ニュース)",
         "rawTitle": "カープ床田寛樹投手 4年12億円の大型契約 FA宣言残留した思い(広島テレビ ニュース) - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZ6ako2cG5hblNMWDd1dHJRRUVPLUg4eXFadXJ4SWFkU1QtQ090Sk1VQXhoSTlINlB1eVZ2OVZjN3FnNV80UERHWXJnTjFqQzVONkNCQ3pwbDBqTm12Qkg3Y3FKTU1oY0lPV1NhUTNucXZNU0NyN2NyWm4tVmljdW04RGtXZzhUd3FOV0dR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUmNiSGltc24xSUFkVFV1VWtFYVktODRPMGxON0Exc19feU9GZy1tNGFVOURTelE3MUxnVHZYekwtc0h5U1RaSFBabEhBcEwxa0FTZzBibms5TW9jMmhHUUlVWjFFdVBaUklfbFRYamhqU2doSWJiekxfbkxVSWc?oc=5",
         "pubDate": "2026-12-04T11:27:00+00:00",
         "source": "Yahoo!ニュース",
         "teamLevel": "球団全般",
@@ -364,10 +392,10 @@
         ]
     },
     {
-        "id": "cf9b2db40655330b",
+        "id": "acfe921117a3c2a7",
         "title": "カープ床田寛樹投手 4年12億円の大型契約 FA宣言残留した思い(広島テレビ ニュース)",
         "rawTitle": "カープ床田寛樹投手 4年12億円の大型契約 FA宣言残留した思い(広島テレビ ニュース) - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUmNiSGltc24xSUFkVFV1VWtFYVktODRPMGxON0Exc19feU9GZy1tNGFVOURTelE3MUxnVHZYekwtc0h5U1RaSFBabEhBcEwxa0FTZzBibms5TW9jMmhHUUlVWjFFdVBaUklfbFRYamhqU2doSWJiekxfbkxVSWc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZ6ako2cG5hblNMWDd1dHJRRUVPLUg4eXFadXJ4SWFkU1QtQ090Sk1VQXhoSTlINlB1eVZ2OVZjN3FnNV80UERHWXJnTjFqQzVONkNCQ3pwbDBqTm12Qkg3Y3FKTU1oY0lPV1NhUTNucXZNU0NyN2NyWm4tVmljdW04RGtXZzhUd3FOV0dR?oc=5",
         "pubDate": "2026-12-04T11:27:00+00:00",
         "source": "Yahoo!ニュース",
         "teamLevel": "球団全般",
@@ -782,21 +810,6 @@
         ]
     },
     {
-        "id": "eba7eeb270c85b6e",
-        "title": "ロッテが小園海斗の獲得を発表「絶対に結果を出したい」 サブロー監督「私が責任を持って指導します」【コメント全文】",
-        "rawTitle": "ロッテが小園海斗の獲得を発表「絶対に結果を出したい」 サブロー監督「私が責任を持って指導します」【コメント全文】 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN0l0UG81OFpmUVNITDhFRDNtTDN6S29jcnVtVmJSVGgwM19YMHFDQTFKOXZhRUVWTGhOWEtLU1FkUDZhUnZCNkhhWWtCR0lMVHBBYnRFUnRKR2kta2pmbFlxLXhsbG5fbW9rdWpwNGtsNS10ZHFTblJqVHhhQVU?oc=5",
-        "pubDate": "2026-12-04T04:45:30+00:00",
-        "source": "Yahoo!ニュース",
-        "teamLevel": "球団全般",
-        "players": [
-            "小園海斗"
-        ],
-        "categories": [
-            "ドラフト・新戦力"
-        ]
-    },
-    {
         "id": "718e25b1f4361fcf",
         "title": "【ロッテ】小園海斗SNS最新投稿「もう一度野球をする機会を...」感謝つづる",
         "rawTitle": "【ロッテ】小園海斗SNS最新投稿「もう一度野球をする機会を...」感謝つづる - 日刊スポーツ",
@@ -901,21 +914,6 @@
         "categories": [
             "試合・戦評",
             "契約・編成"
-        ]
-    },
-    {
-        "id": "c77fedd6ab05e6b1",
-        "title": "小園海斗がカープファンに謝罪「本当に申し訳ございませんでした」ロッテに入団「真摯に野球と向き合い、絶対に結果を出したい」",
-        "rawTitle": "小園海斗がカープファンに謝罪「本当に申し訳ございませんでした」ロッテに入団「真摯に野球と向き合い、絶対に結果を出したい」 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12c1F3VVdQaHI5bDRsMHdKSWVYWm9oa0xHaWZfUkthRHYxekotaUJXeW1TUDAyQVlRODlyZTY0T0JENVRjNEhUb1dvd1R4OXd4S0Jqb2phMVV4QTFCYXRyZmRCVXpOVlUwWnZ2WWRVUWwxcWc0OEJvRnNyR3hSclU?oc=5",
-        "pubDate": "2026-12-04T03:30:53+00:00",
-        "source": "Yahoo!ニュース",
-        "teamLevel": "球団全般",
-        "players": [
-            "小園海斗"
-        ],
-        "categories": [
-            "球団・選手話題"
         ]
     },
     {
@@ -1087,42 +1085,12 @@
         ]
     },
     {
-        "id": "31a7f311f9927009",
-        "title": "「マリーンズで生まれ変わって欲しい」ロッテが小園海斗の獲得を正式発表 サブロー監督が再起に期待 本人も決意表明「絶対に結果を出したい」(CoCoKARAnext)",
-        "rawTitle": "「マリーンズで生まれ変わって欲しい」ロッテが小園海斗の獲得を正式発表 サブロー監督が再起に期待 本人も決意表明「絶対に結果を出したい」(CoCoKARAnext) - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JWkgxMmVQSlJIaTR5V1BrWEROY2tJbWpGbzF3cFNrQ3E1enNfRHZaSEVQV3c5ZW5zdTlPUThrY2dweXY0S2s5V2hLSEI4SWp4WWZueGJITm93eVFncFNrT2kyallCR2xlRGc5SEZiRlFOUThjWHdsUVdQeVZmMTg?oc=5",
-        "pubDate": "2026-12-04T02:05:00+00:00",
-        "source": "Yahoo!ニュース",
-        "teamLevel": "球団全般",
-        "players": [
-            "小園海斗"
-        ],
-        "categories": [
-            "ドラフト・新戦力"
-        ]
-    },
-    {
-        "id": "9bba7436e405f6c8",
-        "title": "ロッテが小園海斗の獲得を発表 小園「野球に集中し、真摯に野球と向き合い、絶対に結果を出したい」(ベースボールキング)",
-        "rawTitle": "ロッテが小園海斗の獲得を発表 小園「野球に集中し、真摯に野球と向き合い、絶対に結果を出したい」(ベースボールキング) - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05MjZwdlZuOFZiN2VfM1hoVnVaTWM4OHBoRUp5Z3FzOGhQU2s5amV2YklaUVdGVllreDJjcGh5cGZtb1gzdHRiY3ZuU0EyVHI3ZlAzSklNSlZpVU5xYWpTc1JaZXhUSDVncVlpUUVRbU5GV05kMW83R0x1Vko4OWs?oc=5",
-        "pubDate": "2026-12-04T02:04:00+00:00",
-        "source": "Yahoo!ニュース",
-        "teamLevel": "球団全般",
-        "players": [
-            "小園海斗"
-        ],
-        "categories": [
-            "ドラフト・新戦力"
-        ]
-    },
-    {
-        "id": "d92bba4227680142",
-        "title": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - Full-Count",
-        "rawTitle": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - Full-Count",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuNlJOSnNqZi01Q1hzNFBLWXFlc1MyZWY1R2RFQWhpd3FOa29jREUzdjFNSjl6eGczZmc5VXZockw0WURTQUwzV0x3TDZtakpNcWFadTRldjg?oc=5",
+        "id": "4ffd5b85da54f6de",
+        "title": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - full-count.jp",
+        "rawTitle": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - full-count.jp",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qdTBhREtJRHVIWHFVUVA4bFFweXM5bmczS3ZyVTZhQWJLRU1EVl92Szd2MmpXSTl2RWxFc2NydEtUX3NDMGItclVZRXNEZ1NHQTZIUDFJSjVNY0k?oc=5",
         "pubDate": "2026-12-04T01:20:36+00:00",
-        "source": "Full-Count",
+        "source": "full-count.jp",
         "teamLevel": "球団全般",
         "players": [
             "小園海斗"
@@ -1132,12 +1100,12 @@
         ]
     },
     {
-        "id": "4ffd5b85da54f6de",
-        "title": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - full-count.jp",
-        "rawTitle": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - full-count.jp",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qdTBhREtJRHVIWHFVUVA4bFFweXM5bmczS3ZyVTZhQWJLRU1EVl92Szd2MmpXSTl2RWxFc2NydEtUX3NDMGItclVZRXNEZ1NHQTZIUDFJSjVNY0k?oc=5",
+        "id": "d92bba4227680142",
+        "title": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - Full-Count",
+        "rawTitle": "小園海斗が「ご報告」 ロッテ移籍発表直後...“ユニ”公開、139文字に込めた思い - Full-Count",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuNlJOSnNqZi01Q1hzNFBLWXFlc1MyZWY1R2RFQWhpd3FOa29jREUzdjFNSjl6eGczZmc5VXZockw0WURTQUwzV0x3TDZtakpNcWFadTRldjg?oc=5",
         "pubDate": "2026-12-04T01:20:36+00:00",
-        "source": "full-count.jp",
+        "source": "Full-Count",
         "teamLevel": "球団全般",
         "players": [
             "小園海斗"
@@ -1249,6 +1217,21 @@
         ],
         "categories": [
             "ドラフト・新戦力"
+        ]
+    },
+    {
+        "id": "80535bae89f36e58",
+        "title": "【ロッテ】小園海斗へサブロー監督「マリーンズで生まれ変わって欲しい」「苦しい1年だったと」",
+        "rawTitle": "【ロッテ】小園海斗へサブロー監督「マリーンズで生まれ変わって欲しい」「苦しい1年だったと」 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53Wk43VFRhSk1FMXpRdFRRSHc1RkdhVkNFZGxhR29oam1rRUMzX3Q4Y05MUU5fdlp1a291emx1X09ieG1USTV4dFBPLXJUZjlxTFF6d09NakVxQ0pTOTlHbEh0eDd3d0lzNDliaWp0UUrSAXhBVV95cUxOZ1ZZZmJXVV9GMGVFVDZMckdsN1NRQThGYzNiV2xtckFYelMtNU9IY0Racm5JQThESDY5X0lwV3dGNzVodDAyeGstMWZuVEFqWU9YdXVTaWJnTlFvakFNOF9RZzVWOUc4cXhYbnRpZU11azBsblRjSDM?oc=5",
+        "pubDate": "2026-12-04T00:37:01+00:00",
+        "source": "日刊スポーツ",
+        "teamLevel": "球団全般",
+        "players": [
+            "小園海斗"
+        ],
+        "categories": [
+            "球団・選手話題"
         ]
     },
     {
@@ -1498,12 +1481,12 @@
         ]
     },
     {
-        "id": "4a0429e3a0ed8686",
-        "title": "【ロッテ】1~6番までが侍ジャパン 坂倉将吾、小園海斗加入で来季オーダーは超強力!",
-        "rawTitle": "【ロッテ】1~6番までが侍ジャパン 坂倉将吾、小園海斗加入で来季オーダーは超強力! - スポーツブル",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vRG0ydll0S2JmLXB3Vi1ubGpkSGREZ0d6TjhFdU5keTZXMUZqQ24xNkUxYTV5VWdVQV91NVpWWHozTkc0ZTQ4?oc=5",
-        "pubDate": "2026-12-03T20:30:00+00:00",
-        "source": "スポーツブル",
+        "id": "a8879a1d7de7837b",
+        "title": "【ロッテ】1~6番までが侍ジャパン 坂倉将吾、小園海斗加入で来季オーダーは超強力!(日刊スポーツ)",
+        "rawTitle": "【ロッテ】1~6番までが侍ジャパン 坂倉将吾、小園海斗加入で来季オーダーは超強力!(日刊スポーツ) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzV2VIb2RZMW9FMGc4OGNURVVBeXFiVWJZUTlHa2xqMnlpdVl6MG8zMmFqbWdpOFFYV1B6Sk0wbTNEaElNTjhJOG5WWVBFQ3FTUXN2MVJxTG9oajBLLWZrNUFzVTBTeUpNMVh6UmE4NS1GVHlmRTk1T1prb1hicVE?oc=5",
+        "pubDate": "2026-12-03T20:30:01+00:00",
+        "source": "Yahoo!ニュース",
         "teamLevel": "球団全般",
         "players": [
             "坂倉将吾",
@@ -1511,6 +1494,21 @@
         ],
         "categories": [
             "球団・選手話題"
+        ]
+    },
+    {
+        "id": "d03440b8b831d918",
+        "title": "【速報】カープから戦力外通告を受けた小園海斗選手 千葉ロッテマリーンズへ移籍 (テレビ新広島)",
+        "rawTitle": "【速報】カープから戦力外通告を受けた小園海斗選手 千葉ロッテマリーンズへ移籍 (テレビ新広島) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2hCNzRvbV85UFBocU40R0NkOElHd0hENVp6SmlnRnFlSE5Rc2VqOHN0cjlzUmlObjBDTktBa3EwQndKV1p0RF9aMWJWQUlXajZqWHl1N2I3M0RaSDZCOXBpVUc0SVI1VGxtTFRVUldja2RMaEhTemZPNVFTUHNKbWdXby0xOF92cVJJVzNR?oc=5",
+        "pubDate": "2026-12-03T19:33:35+00:00",
+        "source": "Yahoo!ニュース",
+        "teamLevel": "球団全般",
+        "players": [
+            "小園海斗"
+        ],
+        "categories": [
+            "契約・編成"
         ]
     }
 ]
